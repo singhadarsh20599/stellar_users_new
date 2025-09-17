@@ -1,0 +1,36 @@
+<%= form_for @changeset, @action, fn f -> %>
+  <div class="mb-3">
+    <%= label f, :name, class: "form-label" %>
+    <%= text_input f, :name, class: "form-control" %>
+    <%= error_tag f, :name %>
+  </div>
+
+  <div class="mb-3">
+    <%= label f, :email, class: "form-label" %>
+    <%= email_input f, :email, class: "form-control" %>
+    <%= error_tag f, :email %>
+  </div>
+
+  <div class="mb-3">
+    <%= label f, :age, class: "form-label" %>
+    <%= number_input f, :age, class: "form-control" %>
+    <%= error_tag f, :age %>
+  </div>
+
+  <div class="mb-3">
+    <%= label f, :phone, class: "form-label" %>
+    <%= text_input f, :phone, class: "form-control" %>
+    <%= error_tag f, :phone %>
+  </div>
+
+  <div class="mb-3">
+    <%= label f, :address, class: "form-label" %>
+    <%= textarea f, :address, class: "form-control", rows: 3 %>
+    <%= error_tag f, :address %>
+  </div>
+
+  <div class="d-flex justify-content-end">
+    <%= submit "Save", class: "btn btn-success" %>
+    <%= link "Back", to: ~p"/", class: "btn btn-secondary ms-2" %>
+  </div>
+<% end %>

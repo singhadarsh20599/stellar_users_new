@@ -1,0 +1,6 @@
+<h2 class="mb-4">Edit User</h2>
+
+<%= render "form.html", Map.put(assigns, :action, Routes.user_path(@conn, :update, @user)) %>
+
+<.link navigate={~p"/users/#{@user}/edit"}>Edit</.link>
+<.link navigate={~p"/"} class="btn btn-secondary ms-2">Back</.link>

@@ -1,0 +1,11 @@
+<.form :let={f} for={@changeset} action={@action}>
+  <.input field={f[:name]} type="text" label="Name" />
+  <.input field={f[:email]} type="text" label="Email" />
+  <.input field={f[:age]} type="number" label="Age" />
+  <.input field={f[:phone]} type="text" label="Phone" />
+  <.input field={f[:address]} type="textarea" label="Address" />
+  <footer>
+    <.button variant="primary">Save User</.button>
+    <.button :if={@return_to} href={@return_to}>Cancel</.button>
+  </footer>
+</.form>

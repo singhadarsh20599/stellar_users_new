@@ -1,0 +1,2 @@
+<h2 class="mb-4">Add New User</h2>
+<%= render "form.html", Map.put(assigns, :action, Routes.user_path(@conn, :create)) %>
